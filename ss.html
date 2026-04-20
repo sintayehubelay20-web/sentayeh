@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>sentayehu belay IT Student Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <header>
+   <img src="stw.jpg" alt="stw"  width="250">
+    </header>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(to right,#333(60, 14, 136) ,red);
+
+            color: violet;
+            line-height: 1;
+            scroll-behavior: smooth;
+        }
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #e1dcec;
+            border-radius: 10px;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: red;
+            border-radius: 10px;
+        }
+        }
+
+.about-img img {
+    width: 100%;
+    max-width: 450px;
+    box-shadow: 0 0 25px orangered, 0 0 50px orangered;
+    border-radius: 50%;
+}
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        nav {
+            background: blue(255, 255, 255, 0.96);
+            backdrop-filter: blur(6px);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.02);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            border-bottom: 1px solid  violet;
+        }
+        .nav-container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            padding: 1rem 0;
+        }
+        .logo {
+            font-weight: 800;
+            font-size: 1.7rem;
+            background: linear-gradient(135deg, blue, yellow);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            letter-spacing: 1px;
+        }
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            flex-wrap: wrap;
+        }
+        .nav-links a {
+            text-decoration: none;
+            font-weight: 500;
+            color: rebeccapurple;
+            transition: 0.2s;
+            font-size: 1rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .nav-links a i {
+            font-size: 0.9rem;
+            color: palegreen;
+        }
+        .nav-links a:hover {
+            color: green;
+            transform: translateY(-2px);
+        }
+        section {
+            padding: 4rem 0 4rem 0;
+            border-bottom: 1px solid rgba(0,0,0,0.05);
+        }
+        .section-title {
+            font-size: 2rem;
+            font-weight: 500;
+            margin-bottom: 2rem;
+            position: relative;
+            display: inline-block;
+            background: linear-gradient(white, #1e3, #7b283a);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+        }
+        .section-title:after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 0;
+            width: 50%;
+            height: 3px;
+            background: green;
+            border-radius: 4px;
+        }
+        .grid-2col {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+        }
+        .card {
+            background: white;
+            border-radius: 28px;
+            padding: 1.8rem;
+            box-shadow: 0 12px 28px -8px rgba(0, 0, 0, 0.08);
+            transition: all 0.25s ease;
+            border: 1px solid black;
+        }
+        .card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 24px 36px -12px rgba(0, 32, 64, 0.15);
+        }
+        .hero {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 2rem;
+        }
+        .hero-content {
+            flex: 1;
+        }
+        .hero-badge {
+            background: white;
+            color: green;
+            padding: 0.5rem 1rem;
+            border-radius: 40px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            display: inline-block;
+            margin-bottom: 1rem;
+        }
+        .hero-content h1 {
+            font-size: 3rem;
+            font-weight: 800;
+            line-height: 1.2;
+            margin-bottom: 1rem;
+        }
+        .highlight {
+            color: #2b9c6c;
+            background: linear-gradient(145deg, pink, red);
+            display: inline-block;
+            padding: 0 0.2rem;
+        }
+        .dept-badge {
+            margin-top: 1rem;
+            background: black;
+            padding: 0.7rem 1.2rem;
+            border-radius: 48px;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            font-weight: 500;
+        }
+        .hero-stats {
+            flex: 0.8;
+            background: rgba(255,255,240,0.5);
+            border-radius: 2rem;
+            padding: 1.5rem;
+            text-align: center;
+        }
+        .skill-game-area {
+            background: linear-gradient(125deg, #ffffff, #f9fdfb);
+            border-radius: 2rem;
+            padding: 1.5rem;
+            margin-top: 1.2rem;
+            border: 1px solid yellow;
+        }
+        .skill-chip {
+            background: #eef2ff;
+            padding: 0.4rem 1rem;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+        .team-buttons {
+            display: flex;
+            gap: 1rem;
+            margin: 1rem 0;
+            flex-wrap: wrap;
+        }
+        .team-btn {
+            background: #f1f5f9;
+            border: none;
+            padding: 0.6rem 1.2rem;
+            border-radius: 40px;
+            font-weight: 600; 
+        }
+        .team-btn.active {
+            background: #2b7a4b;
+            color: white;
+            box-shadow: 0 4px 12px rgba(43,122,75,0.3);
+        }
+        .learning-progress {
+            margin-top: 1.2rem;
+        }
+        .progress-bar-bg {
+            background: #e2e8f0;
+            border-radius: 20px;
+            height: 12px;
+            overflow: hidden;
+        }
+        .progress-fill {
+            background: #2b9c6c;
+            width: 0%;
+            height: 100%;
+            transition: width 0.3s ease;
+            border-radius: 20px;
+        }
+        .project-tech {
+            display: flex;
+            gap: 10px;
+            margin: 1rem 0;
+            flex-wrap: wrap;
+        }
+        .project-tech span {
+            background: #eef2ff;
+            padding: 0.2rem 0.8rem;
+            border-radius: 30px;
+            font-size: 0.75rem;
+            font-weight: 600;
+        }
+        .btn-outline {
+            display: inline-block;
+            margin-top: 1rem;
+            border: 1px solid #2b9c6c;
+            padding: 0.5rem 1.2rem;
+            border-radius: 40px;
+        }
+        .btn-outline:hover {
+            background: #2b9c6c;
+            color: white;
+        }
+        .contact-flex {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+            justify-content: space-between;
+        }
+        .contact-info {
+            flex: 1;
+            background: white;
+            border-radius: 2rem;
+            padding: 1.8rem;
+        }
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+            font-size: 1rem;
+        }
+        .contact-icon {
+            width: 48px;
+            height: 48px;
+            background: #eef2ff;
+            border-radius: 60px;
+            display: inline-flex;
+            align-items: center;
+        }
+        footer {
+            text-align: center;
+            padding: 2rem;
+            color: #5b6e8c;
+            font-size: 0.85rem;
+        }
+        @media (max-width: 720px) {
+            .nav-container {
+                flex-direction: column;
+                gap: 12px;
+            }
+            .hero-content h1 {
+                font-size: 2.2rem;
+            }
+            .section-title {
+                font-size: 1.8rem;
+            }
+        }
+        button {
+            background: none;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+<nav>
+    <div class="container nav-container">
+        <div class="nav-links">
+            <a href="#home"> Home</a>
+            <a href="#skills"> skills</a>
+            <a href="#about"> About</a>
+            <a href="#experience">Experience</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+            <a href="#education">Education</a>
+        </div>
+    </div>
+</nav>
+<main>
+    <section id="home">
+        <div class="container">
+            <h1 class="section-title">home</h1>
+            <div class="hero">
+                <div class="hero-content">
+                    <div class="hero-badge">
+                <h2>mtu 2nd year student</h2>
+                <ul>
+                    <li>name:sentayehu Belay </li>
+                    <li>id: 7890/17 </li>
+                    <li>department:IT </li>
+                    <li>section:B </li>
+                </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="skills">
+        <h1 class="section-title">SKILLS </h1>
+        <div class="container">
+          <h2>my skills</h2>
+            <ul>
+          <li>Html</li>
+          <li>css</li>
+          <li>basice programing</li>
+           <li>Networking</li>
+           </ul>
+        </section>
+         <section id="about">
+            <h1 class="section-title">about</h1>
+            <div class="container">
+        <div class="about-img">
+        </div>
+            <h2 class="heading">About <span>Me</span></h2>
+            <h3>Information <span>Technology Student</span></h3>
+            <p>I focus on creating transparent and efficient digital ecosystems. I am passionate about 
+                how secure systems are built using the foundations of database management and networking.</p>
+        </div>
+    </section>
+<section id="education">
+        <h2 class="section-title">education</h2>
+        <div class="container">
+            
+                    <h2>Relevant Coursework: Networking, Database Systems, Discrete Mathematics, and Web Development.</h2>
+                <div class="education-content">
+                    <div class="year"> 202x - Present</div>
+                    <h3>BSc in Information Technology</h3>
+                    <p><strong>Mizan-Tepi University</strong></p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="experience">
+        <h2 class="section-title">experience</h2>
+        <div class="container">
+            <div class="experience-box">
+                <div class="experience-content">
+                    <div class="year"> 2025 - Present</div>
+                    <h3>Frontend Learner & Developer</h3>
+                    <p>Building various web projects, including a Grocery Information Management System and personal portfolios.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="projects"> 
+    <div class="container">
+        <h2 class="section-title">project</h2>
+    <h2>my projects</h2>
+    <div class="project">
+        <h3>portfolio websites</h3>
+        <p>this is my first portfolio using html and css.</p> 
+       
+    </div>
+    </section>
+    <section id="contact">
+        <div class="container">
+            <h2 class="section-title"> Connect with me</h2>
+            <div class="contact-flex">
+                <div class="contact-info">
+                     <div class="input-box">
+                <input type="number" placeholder="Phone Number">
+                        <p>0952993384</p>
+                <input type="text" placeholder="Email Subject">
+                        <p>sent@sent2121</p>
+            </div>
+            <div class="input-box">
+                <input type="number" placeholder="telegram">
+                <input type="text" placeholder="text">
+            </div>
+                    <div class="contact-item">
+                        <div class="contact-icon"></div>
+                    </div>
+                </div>
+        </div>
+    </section>
+</main>
+<footer>
+    <p> 2026 sentayehu  2nd Year IT Student   for database excellence</p>
+</footer>
+    </html>
+</body>
